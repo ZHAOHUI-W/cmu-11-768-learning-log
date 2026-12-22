@@ -1,5 +1,7 @@
 # Toolformer · 集中阅读问题
 
+[逐题查看初答、反馈、追问与总结](../journal/2026-10-21.md#toolformer-五题)
+
 第 1 讲指定阅读顺序：Toolformer → ReAct → Mini-SWE-Agent。
 
 原文：[Toolformer: Language Models Can Teach Themselves to Use Tools](https://arxiv.org/abs/2302.04761)。本题组依据已下载的论文，重点阅读第 2 节方法、第 4 节实验和多步调用相关局限。完整论文及附录继续保留在阅读范围中。

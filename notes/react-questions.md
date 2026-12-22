@@ -1,5 +1,7 @@
 # ReAct · 集中阅读问题
 
+[逐题查看初答、反馈、追问与总结](../journal/2026-11-03.md)
+
 第 1 讲指定阅读的第二项；接在 Toolformer 之后。
 
 原文：[ReAct: Synergizing Reasoning and Acting in Language Models](https://arxiv.org/abs/2210.03629)。按整篇集中作答、统一反馈；无需背具体实验分数。完整论文与附录继续保留在阅读范围。
